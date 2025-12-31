@@ -47,7 +47,7 @@
     "node-html-parser": "6.1.5",
     "nodemailer": "6.9.15",
     "openai": "4.81.0",
-    "qs": "6.11.2",
+    "qs": "6.14.1",
     "stripe": "17.1.0",
     "@typebot.io/legacy": "workspace:*",
     "@typebot.io/runtime-session-store": "workspace:*"
